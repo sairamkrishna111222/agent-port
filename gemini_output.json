@@ -1,0 +1,19 @@
+{
+  "port": "Gangavaram",
+  "plant": "Bhilai",
+  "departure_dt": "2025-11-28T11:12:12.758755",
+  "predicted_arrival_dt": "2025-12-03T23:25:32.758755",
+  "transit_hours": 132.22,
+  "notes": {
+    "rakes_status": "insufficient",
+    "available_rakes": 9,
+    "missing_rakes": 10,
+    "next_available": "2025-11-28T11:12:12.758755",
+    "distance_km": 550.0,
+    "base_transit_hours": 12.22,
+    "weather_delay_hours": 0.0,
+    "rake_wait_hours": 120.0,
+    "rakes_required": 19,
+    "avg_speed_kmph": 45
+  }
+}
